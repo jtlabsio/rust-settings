@@ -1,0 +1,15 @@
+/target
+
+# macOS
+.DS_Store
+
+# Editor/IDE
+.idea/
+.vscode/
+
+# Environment files
+.env
+.env.*
+
+# Rust (library workspace; lockfile optional)
+Cargo.lock
